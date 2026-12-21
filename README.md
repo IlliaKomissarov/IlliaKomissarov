@@ -6,10 +6,9 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=IlliaKomissarov&style=flat-square&color=0ea5e9&label=Profile+views" alt="views" />
+<a href="https://u8views.com/github/IlliaKomissarov"><img src="https://u8views.com/api/v1/github/profiles/116258677/views/day-week-month-total-count.svg" alt="Profile views" /></a>
 
 <a href="https://www.linkedin.com/in/illia-komissarov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://t.me/LongCapcher"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 
 </div>
 
@@ -65,7 +64,7 @@ Also in daily use: Flowise, Freshdesk, Salesforce, HubSpot, Pipedrive, BigQuery,
 
 ## Let us work together
 
-Have an agent, an automation or an integration in mind? Write to me on [Telegram](https://t.me/LongCapcher) or [LinkedIn](https://www.linkedin.com/in/illia-komissarov/).
+Have an agent, an automation or an integration in mind? Write to me on [LinkedIn](https://www.linkedin.com/in/illia-komissarov/).
 
 <div align="center">
 
